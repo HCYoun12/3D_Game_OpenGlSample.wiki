@@ -1,1 +1,3 @@
-Welcome to the 3D_Game_OpenGlSample wiki!
+20151715 윤홍찬의 3D게임아키텍처응용 실습 작업물 Wiki 입니다.
+
+
